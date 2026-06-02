@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:ics.py - http://git.io/lLljaA
+BEGIN:VEVENT
+DESCRIPTION:iRacing Sebring 12h\nTrack: Sebring\nDauer: 12 Stunden
+DTEND:20260322T010000Z
+LOCATION:Sebring
+DTSTART:20260321T130000Z
+SUMMARY:🏁 iRacing Sebring 12h
+UID:17013894-fb36-41d7-aa1f-81b9da04b85f@1701.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:iRacing Daytona 24\nTrack: Daytona International Speedway\nDauer: 24 Stunden
+DTEND:20260125T120000Z
+LOCATION:Daytona International Speedway
+DTSTART:20260124T120000Z
+SUMMARY:🏁 iRacing Daytona 24
+UID:333f1d4c-078d-46b8-91cc-8ae5aa58f093@333f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Nürburgring Endurance Championship\nTrack: Nordschleife\nDauer: 4 Stunden
+DTEND:20260412T120000Z
+LOCATION:Nordschleife
+DTSTART:20260412T080000Z
+SUMMARY:🏁 Nürburgring Endurance Championship
+UID:6af5a8fb-e1a5-4854-b8a3-bf0c05bb2e80@6af5.org
+END:VEVENT
+END:VCALENDAR
